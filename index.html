@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>langitbiru - Portfolio</title>
+    
+    <!-- Google Fonts: Quicksand -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Tailwind Configuration -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Quicksand', 'sans-serif'],
+                    },
+                    colors: {
+                        wireframe: {
+                            bg: '#fcfcfc',
+                            border: '#1a1a1a',
+                            text: '#1a1a1a',
+                            accent: '#e0e0e0'
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-wireframe-bg text-wireframe-text font-sans antialiased min-h-screen flex flex-col p-4 md:p-8">
+
+    <!-- Header Section -->
+    <header class="wireframe-box mb-8 p-6 md:p-10 flex flex-col md:flex-row justify-between items-center gap-4">
+        <div>
+            <h1 class="text-4xl md:text-5xl font-bold tracking-tight">langitbiru</h1>
+            <p class="text-lg mt-2 font-medium text-gray-600">Developer & Designer</p>
+        </div>
+        <div class="flex items-center gap-4">
+            <a href="https://github.com/langitbiru-gh" target="_blank" rel="noopener noreferrer" class="wireframe-button px-6 py-3 font-bold text-lg inline-flex items-center gap-2 transition-transform hover:-translate-y-1">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-github"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                GitHub
+            </a>
+        </div>
+    </header>
+
+    <!-- Main Content: Portfolio Grid -->
+    <main class="flex-grow flex flex-col gap-6">
+        <div class="wireframe-box p-6 mb-4 inline-block self-start">
+            <h2 class="text-2xl font-bold uppercase tracking-widest border-b-2 border-wireframe-border pb-1 inline-block">Portofolio</h2>
+        </div>
+        
+        <div id="portfolio-container" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            <!-- Portfolio items will be injected here via JavaScript -->
+            
+            <!-- Loading state placeholder -->
+            <div id="loading" class="col-span-full text-center py-10 font-bold text-xl animate-pulse">
+                Loading projects...
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="mt-12 pt-6 border-t-2 border-wireframe-border text-center font-medium">
+        <p>&copy; <span id="year"></span> langitbiru. All rights reserved.</p>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+</body>
+</html>

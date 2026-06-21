@@ -1,0 +1,23 @@
+[
+    {
+        "id": 1,
+        "name": "SDOX",
+        "description": "A scalable, semantic, structured, and deterministic document language.",
+        "url": "https://sdox-dev.vercel.app/",
+        "repo_url": "https://github.com/langitbiru-gh/sdox-scalable-document"
+    },
+    {
+        "id": 2,
+        "name": "MuslimHub API",
+        "description": "API gratis yang menyediakan data seputar Islam seperti Al-Quran, Hadits, dan lain-lain.",
+        "url": "",
+        "repo_url": "https://github.com/langitbiru-gh/muslimhub-api"
+    },
+    {
+        "id": 3,
+        "name": "ID Transport API Hub",
+        "description": "API gratis untuk berbagai jenis transportasi publik di Indonesia.",
+        "url": "https://id-transport-api-hub-two.vercel.app/",
+        "repo_url": "https://github.com/langitbiru-gh/id-transport-api-hub"
+    }
+]
