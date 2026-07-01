@@ -5,10 +5,10 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>langitbiru - Portfolio</title>
     
-    <!-- Google Fonts: Quicksand -->
+    <!-- Google Fonts: JetBrains Mono -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
     
     <!-- Tailwind CSS -->
     <script src="https://cdn.tailwindcss.com"></script>
@@ -19,11 +19,12 @@
             theme: {
                 extend: {
                     fontFamily: {
-                        sans: ['Quicksand', 'sans-serif'],
+                        sans: ['"JetBrains Mono"', 'monospace'],
+                        mono: ['"JetBrains Mono"', 'monospace'],
                     },
                     colors: {
                         wireframe: {
-                            bg: '#fcfcfc',
+                            bg: '#eaeaea',
                             border: '#1a1a1a',
                             text: '#1a1a1a',
                             accent: '#e0e0e0'
@@ -37,42 +38,103 @@
     <!-- Custom CSS -->
     <link rel="stylesheet" href="style.css">
 </head>
-<body class="bg-wireframe-bg text-wireframe-text font-sans antialiased min-h-screen flex flex-col p-4 md:p-8">
+<body class="bg-wireframe-bg text-wireframe-text font-sans antialiased min-h-screen p-4 md:p-8">
 
-    <!-- Header Section -->
-    <header class="wireframe-box mb-8 p-6 md:p-10 flex flex-col md:flex-row justify-between items-center gap-4">
-        <div>
-            <h1 class="text-4xl md:text-5xl font-bold tracking-tight">langitbiru</h1>
-            <p class="text-lg mt-2 font-medium text-gray-600">Developer & Designer</p>
-        </div>
-        <div class="flex items-center gap-4">
-            <a href="https://github.com/langitbiru-gh" target="_blank" rel="noopener noreferrer" class="wireframe-button px-6 py-3 font-bold text-lg inline-flex items-center gap-2 transition-transform hover:-translate-y-1">
-                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-github"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
-                GitHub
-            </a>
-        </div>
-    </header>
-
-    <!-- Main Content: Portfolio Grid -->
-    <main class="flex-grow flex flex-col gap-6">
-        <div class="wireframe-box p-6 mb-4 inline-block self-start">
-            <h2 class="text-2xl font-bold uppercase tracking-widest border-b-2 border-wireframe-border pb-1 inline-block">Portofolio</h2>
-        </div>
+    <!-- macOS Terminal Window -->
+    <div class="max-w-6xl w-full mx-auto border-3 border-[#1a1a1a] bg-[#fcfcfc] shadow-[10px_10px_0px_#1a1a1a] flex flex-col rounded-md overflow-hidden">
         
-        <div id="portfolio-container" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-            <!-- Portfolio items will be injected here via JavaScript -->
-            
-            <!-- Loading state placeholder -->
-            <div id="loading" class="col-span-full text-center py-10 font-bold text-xl animate-pulse">
-                Loading projects...
+        <!-- Terminal Title Bar -->
+        <div class="flex items-center justify-between px-4 py-3 border-b-3 border-[#1a1a1a] bg-[#e2e8f0]">
+            <div class="flex items-center gap-2 select-none">
+                <span class="w-3.5 h-3.5 rounded-full bg-[#ff5f56] border-2 border-[#1a1a1a]"></span>
+                <span class="w-3.5 h-3.5 rounded-full bg-[#ffbd2e] border-2 border-[#1a1a1a]"></span>
+                <span class="w-3.5 h-3.5 rounded-full bg-[#27c93f] border-2 border-[#1a1a1a]"></span>
             </div>
+            <div class="text-xs font-bold text-gray-700 select-none">guest@langitbiru-mac: ~/portfolio</div>
+            <div class="w-12"></div>
         </div>
-    </main>
 
-    <!-- Footer -->
-    <footer class="mt-12 pt-6 border-t-2 border-wireframe-border text-center font-medium">
-        <p>&copy; <span id="year"></span> langitbiru. All rights reserved.</p>
-    </footer>
+        <!-- Terminal Body -->
+        <div class="p-6 md:p-8 flex flex-col gap-8">
+            <!-- Header Section -->
+            <header class="flex flex-col md:flex-row justify-between items-center gap-4 pb-6 border-b-2 border-dashed border-[#1a1a1a]">
+                <div>
+                    <h1 class="text-4xl md:text-5xl font-bold tracking-tight">langitbiru</h1>
+                    <p class="text-base mt-2 font-medium text-gray-600">
+                        <span class="text-green-600 font-bold">$</span> cat developer_info.json
+                    </p>
+                </div>
+                <div class="flex flex-wrap items-center gap-3 justify-center md:justify-end">
+                    <a href="https://github.com/langitbiru-gh" target="_blank" rel="noopener noreferrer" class="wireframe-button px-4 py-2 font-bold text-sm inline-flex items-center gap-2 transition-transform hover:-translate-y-1">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="feather feather-github"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                        GitHub
+                    </a>
+                    <a href="https://saweria.co/langitbirugm" target="_blank" rel="noopener noreferrer" class="wireframe-button px-4 py-2 font-bold text-sm inline-flex items-center gap-2 transition-transform hover:-translate-y-1 bg-[#faae17]/10 hover:bg-[#faae17]/25 border-3">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="1" x2="12" y2="23"></line><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path></svg>
+                        Saweria
+                    </a>
+                    <a href="https://ko-fi.com/langitbirugm" target="_blank" rel="noopener noreferrer" class="wireframe-button px-4 py-2 font-bold text-sm inline-flex items-center gap-2 transition-transform hover:-translate-y-1 bg-[#ff5e5b]/10 hover:bg-[#ff5e5b]/25 border-3">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8h1a4 4 0 0 1 0 8h-1"></path><path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z"></path><line x1="6" y1="1" x2="6" y2="4"></line><line x1="10" y1="1" x2="10" y2="4"></line><line x1="14" y1="1" x2="14" y2="4"></line></svg>
+                        Ko-fi
+                    </a>
+                </div>
+            </header>
+
+            <!-- Main Content: Portfolio -->
+            <main class="flex-grow flex flex-col gap-6">
+                <div class="flex flex-col md:flex-row md:items-center justify-between gap-4">
+                    <div class="wireframe-box p-4 inline-block self-start bg-[#f7f7f7]">
+                        <h2 class="text-xl font-bold uppercase tracking-wider inline-block">
+                            <span class="text-green-600 font-extrabold">></span> projects --list
+                        </h2>
+                    </div>
+                    
+                    <!-- Active tag indicator -->
+                    <div id="active-tag-container" class="hidden wireframe-box px-4 py-2 flex items-center gap-2 self-start md:self-auto bg-[#fff3cd] border-2">
+                        <span class="font-bold text-xs uppercase">Active Tag:</span>
+                        <span id="active-tag-badge" class="bg-[#1a1a1a] text-white text-[10px] px-2 py-0.5 font-mono">--tag</span>
+                        <button id="clear-tag-button" class="text-red-600 hover:text-red-800 font-extrabold text-sm ml-1 focus:outline-none" aria-label="Clear tag filter">✕</button>
+                    </div>
+                </div>
+                
+                <!-- Search and Filters Box -->
+                <div class="wireframe-box p-6 flex flex-col lg:flex-row gap-6 justify-between items-stretch bg-[#fcfcfc]">
+                    <!-- Search Input -->
+                    <div class="flex-1 flex flex-col gap-2">
+                        <label for="search-input" class="font-bold text-xs uppercase tracking-wider text-gray-700">Search Projects</label>
+                        <div class="relative flex items-center">
+                            <span class="absolute left-3.5 text-green-600 font-extrabold select-none">$</span>
+                            <input type="text" id="search-input" placeholder="search --query ..." class="wireframe-input w-full pl-8 pr-4 py-2.5 font-bold text-sm focus:outline-none bg-white font-mono">
+                        </div>
+                    </div>
+                    
+                    <!-- Category Filters -->
+                    <div class="flex flex-col gap-2 min-w-[280px]">
+                        <span class="font-bold text-xs uppercase tracking-wider text-gray-700">Filter Category</span>
+                        <div id="category-filters" class="flex flex-wrap gap-2">
+                            <!-- Category buttons dynamically generated -->
+                            <button class="wireframe-button active px-3 py-1.5 font-bold text-xs uppercase" data-category="all">All</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Grid Container -->
+                <div id="portfolio-container" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 md:gap-8">
+                    <!-- Portfolio items will be injected here via JavaScript -->
+                    
+                    <!-- Loading state placeholder -->
+                    <div id="loading" class="col-span-full text-center py-10 font-bold text-lg animate-pulse">
+                        <span class="text-green-600 font-bold">$</span> loading_projects.sh...
+                    </div>
+                </div>
+            </main>
+
+            <!-- Footer -->
+            <footer class="pt-6 border-t-2 border-dashed border-[#1a1a1a] text-center font-medium text-xs text-gray-600">
+                <p>&copy; <span id="year"></span> langitbiru. All rights reserved. Run on port 80</p>
+            </footer>
+        </div>
+    </div>
 
     <!-- Scripts -->
     <script src="script.js"></script>

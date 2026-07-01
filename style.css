@@ -1,17 +1,30 @@
-/* Minimalist Wireframe Styles */
+/* Retro macOS Terminal Styles */
 
 body {
-    /* Adding a subtle dot pattern for that blueprint/wireframe feel */
-    background-image: radial-gradient(#d1d5db 1px, transparent 1px);
-    background-size: 20px 20px;
+    /* Subtle programmer layout dot grid background */
+    background-image: radial-gradient(#b2b7c2 1.5px, transparent 1.5px);
+    background-size: 24px 24px;
+    background-color: #e5e7eb;
 }
 
-/* Base box styling with hard shadows for the wireframe look */
+/* Base box styling with hard shadows for the wireframe/neo-brutalist look */
 .wireframe-box {
     background-color: #fcfcfc;
     border: 3px solid #1a1a1a;
-    box-shadow: 6px 6px 0px #1a1a1a;
+    box-shadow: 5px 5px 0px #1a1a1a;
     transition: all 0.2s ease-in-out;
+}
+
+/* Custom Input Field resembling Terminal input */
+.wireframe-input {
+    border: 3px solid #1a1a1a;
+    box-shadow: 4px 4px 0px #1a1a1a;
+    transition: all 0.2s ease-in-out;
+}
+
+.wireframe-input:focus {
+    box-shadow: 6px 6px 0px #1a1a1a;
+    transform: translate(-2px, -2px);
 }
 
 /* Buttons and interactive elements */
@@ -22,6 +35,7 @@ body {
     cursor: pointer;
     text-decoration: none;
     color: #1a1a1a;
+    transition: all 0.15s ease-in-out;
 }
 
 .wireframe-button:hover {
@@ -34,23 +48,99 @@ body {
     transform: translate(4px, 4px);
 }
 
-/* Card hover effect */
+/* Active buttons - pressed down look */
+.wireframe-button.active {
+    background-color: #1a1a1a !important;
+    color: #fcfcfc !important;
+    box-shadow: 0px 0px 0px #1a1a1a !important;
+    transform: translate(4px, 4px);
+}
+
+/* Card layout styled as a mini terminal window */
 .wireframe-card {
-    background-color: #fcfcfc;
     border: 3px solid #1a1a1a;
-    box-shadow: 8px 8px 0px #1a1a1a;
+    box-shadow: 6px 6px 0px #1a1a1a;
     transition: all 0.2s ease;
     display: flex;
     flex-direction: column;
+    border-radius: 4px;
+    overflow: hidden;
 }
 
 .wireframe-card:hover {
-    transform: translate(-4px, -4px);
-    box-shadow: 12px 12px 0px #1a1a1a;
+    transform: translate(-3px, -3px);
+    box-shadow: 9px 9px 0px #1a1a1a;
 }
 
-/* Accent lines inside cards */
+/* Accent dashed lines inside cards */
 .wireframe-divider {
     border-top: 3px dashed #1a1a1a;
-    margin: 1rem 0;
+    margin: 0.75rem 0;
+}
+
+/* Interactive CLI Tag Flags */
+.tag-pill {
+    display: inline-block;
+    font-size: 0.7rem;
+    font-weight: 700;
+    padding: 0.15rem 0.5rem;
+    border: 2px solid #1a1a1a;
+    background-color: #fcfcfc;
+    box-shadow: 2px 2px 0px #1a1a1a;
+    transition: all 0.15s ease-in-out;
+    cursor: pointer;
+    user-select: none;
+    border-radius: 2px;
+}
+
+.tag-pill:hover {
+    background-color: #eaeaea;
+    transform: translate(-1px, -1px);
+    box-shadow: 3px 3px 0px #1a1a1a;
+}
+
+.tag-pill:active {
+    transform: translate(2px, 2px);
+    box-shadow: 0px 0px 0px #1a1a1a;
+}
+
+/* Active tag state */
+.tag-pill.active-tag {
+    background-color: #1a1a1a !important;
+    color: #fcfcfc !important;
+    box-shadow: 0px 0px 0px #1a1a1a !important;
+}
+
+/* Coming Soon status badge */
+.coming-soon-badge {
+    display: inline-block;
+    font-size: 0.7rem;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    padding: 0.25rem 0.5rem;
+    border: 2px dashed #1a1a1a;
+    background-color: #1a1a1a;
+    color: #ffffff;
+    border-radius: 2px;
+}
+
+/* Dynamic category pastel backgrounds */
+.bg-pastel-developer-tools {
+    background-color: #e8dfff !important; /* Pastel Lavender */
+}
+.bg-pastel-api {
+    background-color: #c7f5d9 !important; /* Pastel Mint */
+}
+.bg-pastel-web-app {
+    background-color: #d1ecf1 !important; /* Pastel Blue */
+}
+.bg-pastel-data-science {
+    background-color: #ffe3d1 !important; /* Pastel Peach */
+}
+.bg-pastel-web-platform {
+    background-color: #fce4ec !important; /* Pastel Pink */
+}
+.bg-pastel-default {
+    background-color: #f3f4f6 !important; /* Clean Grey */
 }

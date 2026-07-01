@@ -4,20 +4,54 @@
         "name": "SDOX",
         "description": "A scalable, semantic, structured, and deterministic document language.",
         "url": "https://sdox-dev.vercel.app/",
-        "repo_url": "https://github.com/langitbiru-gh/sdox-scalable-document"
+        "repo_url": "https://github.com/langitbiru-gh/sdox-scalable-document",
+        "category": "Developer Tools",
+        "tags": ["Compiler", "Document Format", "Parser"]
     },
     {
         "id": 2,
         "name": "MuslimHub API",
-        "description": "API gratis yang menyediakan data seputar Islam seperti Al-Quran, Hadits, dan lain-lain.",
+        "description": "A free public API providing Islamic information, such as Al-Quran, Hadiths, prayer times, and more.",
         "url": "",
-        "repo_url": "https://github.com/langitbiru-gh/muslimhub-api"
+        "repo_url": "https://github.com/langitbiru-gh/muslimhub-api",
+        "category": "API",
+        "tags": ["API", "Golang", "Islamic Tools"]
     },
     {
         "id": 3,
         "name": "ID Transport API Hub",
-        "description": "API gratis untuk berbagai jenis transportasi publik di Indonesia.",
+        "description": "A free API hub providing real-time data and schedules for public transportation systems in Indonesia.",
         "url": "https://id-transport-api-hub-two.vercel.app/",
-        "repo_url": "https://github.com/langitbiru-gh/id-transport-api-hub"
+        "repo_url": "https://github.com/langitbiru-gh/id-transport-api-hub",
+        "category": "API",
+        "tags": ["API", "Public Transit", "Indonesia"]
+    },
+    {
+        "id": 4,
+        "name": "Chord Builder",
+        "description": "An interactive web application to construct musical instruments and sequences from chords, designed as easily as assembling lego blocks.",
+        "url": "https://chord-builder-kappa.vercel.app/",
+        "repo_url": "",
+        "category": "Web App",
+        "tags": ["Music", "Interactive", "React", "Web Audio API"]
+    },
+    {
+        "id": 5,
+        "name": "Kaggle Dataset Collection",
+        "description": "A curated collection of datasets published on Kaggle for data science, machine learning, and analytics research.",
+        "url": "https://www.kaggle.com/langitbirukg",
+        "repo_url": "",
+        "category": "Data Science",
+        "tags": ["Data Science", "Machine Learning", "Datasets", "Kaggle"]
+    },
+    {
+        "id": 6,
+        "name": "dolanid",
+        "description": "A documentation and archiving platform dedicated to preserving traditional games and play cultures in Indonesia. (Coming Soon)",
+        "url": "",
+        "repo_url": "",
+        "category": "Web Platform",
+        "tags": ["Culture", "Archiving", "Traditional Games", "Indonesia"],
+        "status": "coming-soon"
     }
 ]
